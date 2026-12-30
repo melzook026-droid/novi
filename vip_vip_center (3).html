@@ -1,0 +1,286 @@
+<!DOCTYPE html><html lang="ar" dir="rtl" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مركز VIP والعضويات — NOVIX نوفيكس</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'royal-purple': '#6D28D9',
+        'neon-purple': '#A855F7',
+        'luxury-gold': '#D4AF37',
+        'deep-black': '#0D0B14',
+        'success': '#22C55E',
+        'on-success': '#052E16',
+        'warning': '#F59E0B',
+        'on-warning': '#271500',
+        'info': '#38BDF8',
+        'on-info': '#082F49',
+        'light-primary': '#5300B7',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#6D28D9',
+        'light-on-primary-container': '#DAC5FF',
+        'light-secondary': '#8127CF',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#9C48EA',
+        'light-on-secondary-container': '#FFFBFF',
+        'light-tertiary': '#735C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#CCA830',
+        'light-on-tertiary-container': '#4F3E00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF7FF',
+        'light-on-background': '#1C1A24',
+        'light-surface': '#FDF7FF',
+        'light-surface-dim': '#DED8E5',
+        'light-surface-bright': '#FDF7FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8F1FF',
+        'light-surface-container': '#F2EBF9',
+        'light-surface-container-high': '#ECE6F3',
+        'light-surface-container-highest': '#E6E0EE',
+        'light-on-surface': '#1C1A24',
+        'light-surface-variant': '#E9DFF4',
+        'light-on-surface-variant': '#4A4455',
+        'light-outline': '#7B7486',
+        'light-outline-variant': '#CCC3D7',
+        'light-inverse-surface': '#322F39',
+        'light-inverse-on-surface': '#F5EEFC',
+        'light-inverse-primary': '#D3BBFF',
+        'dark-primary': '#D3BBFF',
+        'dark-on-primary': '#3F008D',
+        'dark-primary-container': '#6D28D9',
+        'dark-on-primary-container': '#DAC5FF',
+        'dark-secondary': '#DDB7FF',
+        'dark-on-secondary': '#490080',
+        'dark-secondary-container': '#6F00BE',
+        'dark-on-secondary-container': '#D6A9FF',
+        'dark-tertiary': '#E9C349',
+        'dark-on-tertiary': '#3C2F00',
+        'dark-tertiary-container': '#CCA830',
+        'dark-on-tertiary-container': '#4F3E00',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#14121B',
+        'dark-on-background': '#E6E0EE',
+        'dark-surface': '#14121B',
+        'dark-surface-dim': '#14121B',
+        'dark-surface-bright': '#3B3842',
+        'dark-surface-container-lowest': '#0F0D16',
+        'dark-surface-container-low': '#1C1A24',
+        'dark-surface-container': '#211E28',
+        'dark-surface-container-high': '#2B2933',
+        'dark-surface-container-highest': '#36333E',
+        'dark-on-surface': '#E6E0EE',
+        'dark-surface-variant': '#4A4455',
+        'dark-on-surface-variant': '#CCC3D7',
+        'dark-outline': '#958DA1',
+        'dark-outline-variant': '#4A4455',
+        'dark-inverse-surface': '#E6E0EE',
+        'dark-inverse-on-surface': '#322F39',
+        'dark-inverse-primary': '#7331DF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '28px',
+        'page-margin': '16px',
+        'nav-height': '72px',
+      },
+      fontFamily: {
+        'display': ['"Cairo"', 'sans-serif'],
+        'headline': ['"Cairo"', 'sans-serif'],
+        'title': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'body': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'label': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-deep-black text-dark-on-surface font-body antialiased">
+  <div class="min-h-[884px] w-full max-w-[390px] mx-auto bg-dark-surface flex flex-col justify-between pb-8 relative overflow-x-hidden" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Header -->
+    <header class="sticky top-0 z-30 bg-dark-surface/95 border-b border-dark-outline-variant/30 px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <button type="button" aria-label="رجوع" class="h-9 w-9 rounded-full bg-dark-surface-container-high border border-dark-outline-variant/40 flex items-center justify-center text-dark-on-surface">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+        </button>
+        <h1 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-dark-on-surface">مركز VIP الفاخر</h1>
+      </div>
+      <a href="#compare" data-design-text-token="label-md" class="font-label text-label-md text-dark-tertiary">مقارنة الباقات</a>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 min-w-0 flex flex-col gap-gutter-xl px-page-margin pt-gutter-lg">
+
+      <!-- Tier Selector Tabs -->
+      <section aria-label="فئات العضوية">
+        <div role="tablist" class="flex items-center gap-gutter-sm overflow-x-auto no-scrollbar">
+          <button role="tab" aria-selected="false" type="button" class="shrink-0 rounded-full bg-dark-surface-container-high px-gutter-md py-gutter-xs text-dark-on-surface-variant">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Bronze</span>
+          </button>
+          <button role="tab" aria-selected="false" type="button" class="shrink-0 rounded-full bg-dark-surface-container-high px-gutter-md py-gutter-xs text-dark-on-surface-variant">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Silver</span>
+          </button>
+          <button role="tab" aria-selected="false" type="button" class="shrink-0 rounded-full bg-dark-surface-container-high px-gutter-md py-gutter-xs text-dark-on-surface border border-luxury-gold/40">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Gold</span>
+          </button>
+          <button role="tab" aria-selected="false" type="button" class="shrink-0 rounded-full bg-dark-surface-container-high px-gutter-md py-gutter-xs text-info">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Diamond</span>
+          </button>
+          <button role="tab" aria-selected="true" type="button" class="shrink-0 rounded-full bg-dark-tertiary px-gutter-lg py-gutter-xs text-dark-on-tertiary">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Black VIP</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Black VIP Showcase Card -->
+      <section aria-label="بطاقة العضوية المختارة">
+        <article class="rounded-xl bg-dark-surface-container-lowest border border-luxury-gold p-gutter-xl flex flex-col gap-gutter-md shadow-lg shadow-luxury-gold/15">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-gutter-sm">
+              <div class="h-12 w-12 rounded-lg bg-luxury-gold/20 border border-luxury-gold flex items-center justify-center text-luxury-gold">
+                <span class="material-symbols-outlined text-headline-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">workspace_premium</span>
+              </div>
+              <div>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-tertiary">Black VIP</h2>
+                <p data-design-text-token="body-sm" class="text-body-sm text-dark-on-surface-variant">أعلى فئة نخبة في نوفيكس</p>
+              </div>
+            </div>
+            <span class="rounded-full bg-royal-purple px-gutter-md py-gutter-xs text-light-on-primary">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">الأكثر تميزاً</span>
+            </span>
+          </div>
+
+          <div class="flex items-baseline gap-gutter-xs pt-gutter-sm border-t border-dark-outline-variant/30">
+            <span data-design-text-token="display-lg-mobile" class="font-headline text-display-lg-mobile text-dark-on-surface tabular-nums">4,900</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-dark-tertiary">عملة / شهرياً</span>
+          </div>
+        </article>
+      </section>
+
+      <!-- Perks Grid -->
+      <section aria-label="مزايا العضوية" class="flex flex-col gap-gutter-md">
+        <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-dark-on-surface">مزايا Black VIP الحصرية</h3>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <div class="rounded-lg bg-dark-surface-container border border-dark-outline-variant/40 p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-luxury-gold text-headline-md" aria-hidden="true">auto_awesome</span>
+            <h4 data-design-text-token="title-sm" class="font-title text-title-sm text-dark-on-surface">دخولية ملكية</h4>
+            <p data-design-text-token="body-sm" class="text-body-sm text-dark-on-surface-variant">تأثير دخول ذهبي خاص عند دخول أي غرفة صوتية</p>
+          </div>
+          <div class="rounded-lg bg-dark-surface-container border border-dark-outline-variant/40 p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-neon-purple text-headline-md" aria-hidden="true">bolt</span>
+            <h4 data-design-text-token="title-sm" class="font-title text-title-sm text-dark-on-surface">مضاعفة XP 3x</h4>
+            <p data-design-text-token="body-sm" class="text-body-sm text-dark-on-surface-variant">ترقية مستواك بسرعة مضاعفة بثلاث مرات</p>
+          </div>
+          <div class="rounded-lg bg-dark-surface-container border border-dark-outline-variant/40 p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-dark-primary text-headline-md" aria-hidden="true">shield</span>
+            <h4 data-design-text-token="title-sm" class="font-title text-title-sm text-dark-on-surface">حماية الغرف</h4>
+            <p data-design-text-token="body-sm" class="text-body-sm text-dark-on-surface-variant">حصانة من الطرد وحجز مقعد VIP تلقائياً</p>
+          </div>
+          <div class="rounded-lg bg-dark-surface-container border border-dark-outline-variant/40 p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-luxury-gold text-headline-md" aria-hidden="true">support_agent</span>
+            <h4 data-design-text-token="title-sm" class="font-title text-title-sm text-dark-on-surface">دعم فوري</h4>
+            <p data-design-text-token="body-sm" class="text-body-sm text-dark-on-surface-variant">أولوية قصوى في المساعدة وسحب الأرباح</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Subscription Duration -->
+      <section aria-label="مدة الاشتراك" class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">اختر مدة الاشتراك</h3>
+        <div class="grid grid-cols-3 gap-gutter-sm">
+          <button type="button" class="rounded-lg bg-dark-surface-container-high border border-dark-outline-variant/40 p-gutter-md text-center">
+            <span data-design-text-token="title-sm" class="font-title text-title-sm text-dark-on-surface block">شهر واحد</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant tabular-nums">4,900</span>
+          </button>
+          <button type="button" class="rounded-lg bg-royal-purple/30 border border-luxury-gold p-gutter-md text-center">
+            <span data-design-text-token="title-sm" class="font-title text-title-sm text-dark-tertiary block">3 أشهر</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface tabular-nums">12,500</span>
+          </button>
+          <button type="button" class="rounded-lg bg-dark-surface-container-high border border-dark-outline-variant/40 p-gutter-md text-center">
+            <span data-design-text-token="title-sm" class="font-title text-title-sm text-dark-on-surface block">سنة كاملة</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant tabular-nums">45,000</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Primary Upgrade CTA -->
+      <button data-component-id="button-vip" data-component-type="button" data-component-variant="secondary" type="button" class="w-full rounded-full bg-luxury-gold py-gutter-md text-deep-black">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">ترقية إلى Black VIP الآن</span>
+      </button>
+
+    </main>
+
+  </div>
+
+
+</body></html>

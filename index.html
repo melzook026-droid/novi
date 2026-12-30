@@ -1,0 +1,60 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#0D0B14"><title>NOVIX | نوفيكس</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap');
+:root{--bg:#0D0B14;--surface:#1C1A24;--surface2:#211E28;--purple:#6D28D9;--neon:#A855F7;--gold:#D4AF37;--text:#F1ECF8;--muted:#A9A1B6}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:'IBM Plex Sans Arabic',sans-serif}header{height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 18px;background:#14121b;position:sticky;top:0;z-index:4;border-bottom:1px solid #ffffff10}.brand{font:800 25px Cairo;color:#d9c2ff;letter-spacing:1px}.brand span{color:var(--gold)}button{border:0;color:white;background:var(--purple);border-radius:14px;padding:12px 16px;font:600 14px inherit}main{padding:16px 16px 95px}.hero{background:linear-gradient(135deg,#31105e,#6d28d9 60%,#25113e);border:1px solid #a855f755;border-radius:24px;padding:22px;margin-bottom:20px}.hero h1{font:800 25px Cairo;margin:0 0 5px}.hero p{color:#e1d4f5;margin:0 0 16px}.section-title{font:700 18px Cairo;margin:22px 0 12px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.tile{background:var(--surface);border:1px solid #ffffff0c;border-radius:18px;padding:15px;min-height:100px;text-decoration:none;color:var(--text);display:flex;flex-direction:column;gap:8px}.tile b{font-size:14px}.tile small{color:var(--muted);font-size:11px}.ico{font-size:24px}.row{display:flex;align-items:center;justify-content:space-between;gap:10px}.pill{background:#6d28d933;color:#d9c2ff;border-radius:20px;padding:5px 10px;font-size:11px}.nav{position:fixed;bottom:0;left:0;right:0;background:#17141f;border-top:1px solid #ffffff18;display:flex;justify-content:space-around;padding:9px 3px calc(9px + env(safe-area-inset-bottom));z-index:5}.nav button{background:transparent;color:#9d96aa;padding:6px 9px;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:10px}.nav button.active{color:#d7baff}.nav span{font-size:19px}.screenframe{position:fixed;inset:0;background:var(--bg);z-index:10;display:none;flex-direction:column}.screenframe.show{display:flex}.framehead{height:55px;display:flex;align-items:center;padding:0 14px;gap:14px;background:#17141f}.framehead button{padding:7px 12px}.framebody{border:0;flex:1;width:100%;background:#14121b}.form{display:grid;gap:10px}.form input{background:#211e28;color:white;border:1px solid #ffffff20;padding:14px;border-radius:12px;font:inherit;direction:rtl}.muted{color:var(--muted)}.status{font-size:12px;color:#c9b4ed;min-height:18px}.hide{display:none!important}
+</style></head><body>
+<header><div class="brand">NOVI<span>X</span></div><div class="row"><span class="pill" id="connection">غير متصل</span><button onclick="showAuth()">دخول</button></div></header>
+<main id="home">
+ <section class="hero"><div class="pill">عالمك الاجتماعي في مكان واحد</div><h1>أهلاً بك في NOVIX ✨</h1><p>اكتشف أصدقاء جدد، انضم للغرف، العب وشارك لحظاتك.</p><div class="row"><button onclick="openScreen('home_discovery.html','الرئيسية')">اكتشف الآن</button><button style="background:#ffffff20" onclick="showAuth()">إنشاء حساب</button></div></section>
+ <div class="row"><div class="section-title">استكشف نوفيكس</div><span class="pill">NOVIX</span></div>
+ <div class="grid" id="featureGrid"></div>
+ <div class="section-title">مساحتك الشخصية</div><div class="grid">
+ <a class="tile" onclick="openScreen('my_profile.html','حسابي')"><span class="ico">👤</span><b>الملف الشخصي</b><small>بياناتك ومستواك وإنجازاتك</small></a>
+ <a class="tile" onclick="openScreen('vip_vip_center.html','VIP')"><span class="ico">👑</span><b>عضويات VIP</b><small>اكتشف المزايا والمستويات</small></a>
+ <a class="tile" onclick="apiGet('/wallet')"><span class="ico">💎</span><b>المحفظة</b><small>الرصيد وسجل المعاملات</small></a>
+ <a class="tile" onclick="apiGet('/notifications')"><span class="ico">🔔</span><b>الإشعارات</b><small>آخر التنبيهات والإعلانات</small></a>
+ </div>
+ <div class="section-title">كل أقسام NOVIX</div><div id="allFeatures" class="grid"></div>
+ <div id="output" class="status"></div>
+</main>
+<nav class="nav">
+ <button class="active" onclick="tab('home',this)"><span>⌂</span>الرئيسية</button>
+ <button onclick="openScreen('chats.html','المحادثات')"><span>✉</span>المحادثات</button>
+ <button onclick="openScreen('games_center.html','الألعاب')"><span>🎮</span>الألعاب</button>
+ <button onclick="openScreen('communities_feed.html','المجتمع')"><span>◎</span>المجتمع</button>
+ <button onclick="openScreen('my_profile.html','حسابي')"><span>♙</span>حسابي</button>
+</nav>
+<div class="screenframe" id="frame"><div class="framehead"><button onclick="closeScreen()">رجوع</button><b id="frameTitle">NOVIX</b></div><iframe class="framebody" id="screen" allow="camera; microphone; autoplay; fullscreen"></iframe></div>
+<div id="auth" class="screenframe"><div class="framehead"><button onclick="hideAuth()">رجوع</button><b>حساب NOVIX</b></div><div style="padding:22px;overflow:auto"><div class="hero"><h1>مرحباً بك في NOVIX</h1><p>سجّل دخولك أو أنشئ حسابك للانضمام إلى المجتمع.</p></div><div class="form"><input id="identifier" placeholder="اسم المستخدم أو البريد الإلكتروني أو الهاتف"><input id="password" type="password" placeholder="كلمة المرور"><input id="username" placeholder="اسم المستخدم (للحساب الجديد)"><input id="display" placeholder="اسم العرض (للحساب الجديد)"><input id="email" placeholder="البريد الإلكتروني (اختياري)"><button onclick="login()">تسجيل الدخول</button><button style="background:#3c2559" onclick="register()">إنشاء حساب جديد</button><div id="authStatus" class="status"></div></div></div></div>
+<script>
+const API=localStorage.getItem('novix_api')||'http://10.0.2.2:8000/api/v1';
+let token=localStorage.getItem('novix_token')||'';
+const features=[
+['🏠','الرئيسية والاكتشاف','home_discovery.html','اكتشاف المحتوى والغرف والأصدقاء'],
+['💬','المحادثات','chats.html','الرسائل والمحادثات'],
+['🎮','الألعاب والترفيه','games_center.html','الألعاب والتحديات'],
+['👥','المجتمع والمنشورات','communities_feed.html','المجتمعات والتفاعل'],
+['🎙️','الغرف الصوتية','live_voice_room.html','الغرف المباشرة'],
+['👑','مركز VIP','vip_vip_center.html','العضويات والمزايا'],
+['👤','الملف الشخصي','my_profile.html','حسابك وتخصيصه'],
+['🎁','الهدايا والعملات','','الهدايا الافتراضية والعملات'],
+['🏆','البطولات والإنجازات','','التحديات والترتيب'],
+['💰','المحفظة والمكافآت','','الرصيد والمعاملات'],
+['🔔','الإشعارات','','تنبيهاتك وإعلانات التطبيق'],
+['⚙️','الإعدادات والدعم','','الخصوصية والأمان والمساعدة']
+];
+function draw(){let a=document.getElementById('featureGrid'),b=document.getElementById('allFeatures');features.slice(0,6).forEach(x=>a.innerHTML+=card(x));features.forEach(x=>b.innerHTML+=card(x))}
+function card(x){return `<a class="tile" onclick="${x[2]?`openScreen('${x[2]}','${x[1]}')`:`coming('${x[1]}')`}"><span class="ico">${x[0]}</span><b>${x[1]}</b><small>${x[3]}</small></a>`}
+function openScreen(file,title){document.getElementById('screen').src='screens/'+file;document.getElementById('frameTitle').innerText=title;document.getElementById('frame').classList.add('show')}
+function closeScreen(){document.getElementById('frame').classList.remove('show');document.getElementById('screen').src='about:blank'}
+function tab(id,el){document.querySelectorAll('.nav button').forEach(x=>x.classList.remove('active'));el.classList.add('active');}
+function showAuth(){document.getElementById('auth').classList.add('show')}function hideAuth(){document.getElementById('auth').classList.remove('show')}
+async function req(path,method='GET',body=null){let r=await fetch(API+path,{method,headers:{'Content-Type':'application/json',...(token?{Authorization:'Bearer '+token}:{})},...(body?{body:JSON.stringify(body)}:{})});let j=await r.json();if(!r.ok)throw Error(j.detail||'حدث خطأ');return j}
+async function login(){let s=document.getElementById('authStatus');try{let d=await req('/auth/login','POST',{identifier:document.getElementById('identifier').value,password:document.getElementById('password').value});token=d.access_token;localStorage.setItem('novix_token',token);s.innerText='تم تسجيل الدخول بنجاح';document.getElementById('connection').innerText='متصل';}catch(e){s.innerText=e.message}}
+async function register(){let s=document.getElementById('authStatus');try{let d=await req('/auth/register','POST',{username:document.getElementById('username').value,email:document.getElementById('email').value||null,password:document.getElementById('password').value,display_name:document.getElementById('display').value||document.getElementById('username').value});s.innerText='تم إنشاء الحساب. سجّل الدخول الآن.';}catch(e){s.innerText=e.message}}
+async function apiGet(path){let o=document.getElementById('output');try{let d=await req(path);o.innerText=JSON.stringify(d,null,2)}catch(e){o.innerText=e.message}}
+function coming(name){document.getElementById('output').innerText='قسم '+name+' جاهز للربط التفصيلي ضمن المرحلة التالية.'}
+async function ping(){try{let r=await fetch(API.replace('/api/v1','')+'/health');if(r.ok)document.getElementById('connection').innerText='الخادم متصل'}catch(e){}}
+draw();ping();
+</script></body></html>
